@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Catálogo de Productos - Consumo de API</title>
+        <!-- Importación de Chart.js vía CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                max-width: 900px;
+                margin: 30px auto;
+                padding: 0 20px;
+                background-color: #f4f6f9;
+                color: #333;
+            }
+            h1, h2 {
+                text-align: center;
+                color: #1e293b;
+            }
+            .contenedor {
+                background: #ffffff;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+                margin-bottom: 25px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 10px;
+            }
+            th, td {
+                border: 1px solid #cbd5e1;
+                padding: 10px;
+                text-align: left;
+            }
+            th {
+                background-color: #2563eb;
+                color: white;
+            }
+            tr:nth-child(even) {
+                background-color: #f8fafc;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Panel de Productos (API REST + MySQL)</h1>
+
+        <div class="contenedor">
+            <h2>Listado de Productos</h2>
+            <!-- Contenedor requerido para inyectar la tabla desde JavaScript -->
+            <div id="tabla-datos">Cargando datos...</div>
+        </div>
+
+        <div class="contenedor">
+            <h2>Gráfica de Precios por Producto</h2>
+            <!-- Lienzo requerido por Chart.js -->
+            <canvas id="miGrafica"></canvas>
+        </div>
+
+        <!-- Enlace al archivo de lógica JavaScript -->
+        <script src="app.js"></script>
+    </body>
+</html>
